@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Savory Haven Restaurant</title>
+</head>
+<body>
+
+    <header>
+        <h1>Savory Haven Restaurant</h1>
+        <p>Fresh Flavors, Warm Hospitality!</p>
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#menu">Menu</a> |
+            <a href="#about">About</a> |
+            <a href="#reservations">Reservations</a>
+            <a href="#contact">Contact</a>
+        </p>
+    </header>
+
+    <hr>
+
+    <section id="home">
+        <h2>Welcome to Savory Haven</h2>
+        <img 
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" 
+            alt="Savory Haven Restaurant dining area" 
+            width="400" 
+            height="250"
+        >
+        <p>Welcome to Savory Haven Restaurant, where authentic Nigerian flavors and warm hospitality meet. Every dish is freshly prepared using locally sourced ingredients.</p>
+    </section>
+
+    <hr>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <h3>Main Dishes</h3>
+        <ul>
+    <img 
+            src="Easy Nigerian Jollof Rice with Grilled Chicken 🍗🍚.jfif" 
+            alt="Smoky Jollof Rice with Grilled Chicken" 
+            width="400" 
+            height="250"
+        >        
+            <li>Smoky Jollof Rice & Grilled Chicken </li>
+            <hr>
+            <img 
+            src="Pounded Yam with Efo Riro.png" 
+            alt="Smoky Jollof Rice with Grilled Chicken" 
+            width="400" 
+            height="250"
+        >        
+            <li>Pounded Yam & Efo Riro</li>
+            <hr>
+             <img 
+            src=" 601512093996078399.jfif" 
+            alt="Smoky Jollof Rice with Grilled Chicken" 
+            width="400" 
+            height="250"
+        >      
+            <li>Ofada Rice & Ayamase Sauce </li>
+           
+            <hr>    
+        </ul>
+
+        <h3>Sides & Drinks</h3>
+        <ul>
+            <li>Fried Sweet Plantains (Dodo) </li>
+             <img 
+            src=" Have a good night sleep.jfif" 
+            alt="Smoky Jollof Rice with Grilled Chicken" 
+            width="400" 
+            height="250"
+        > 
+        <hr>  
+            <li>Beef Meat Pie </li>
+              <img 
+            src="Nigerian meat pie.jfif" 
+            alt="Beef Meat Pie" 
+            width="400" 
+            height="250"
+        > 
+        <hr>  
+            <li>Chilled Zobo & Pineapple Juice </li>
+              <img 
+            src="Zobo drink - KikiFoodies.jfif" 
+            alt="Chilled Zobo" 
+            width="400" 
+            height="250"
+        > 
+             <img 
+            src="Kombucha Recipe Ideas _ Easy Homemade Fermented Tea Drinks.jfif" 
+            alt="Pineapple Juice" 
+            width="400" 
+            height="250"
+        > 
+        <hr>  
+        </ul>
+    </section>
+
+    <hr>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Founded with a love for traditional Nigerian cooking, Savory Haven Restaurant brings families and friends together over generous plates of home-style food made from fresh local farm produce and aromatic spices.</p>
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: 24 Babcock Road, Ilishan-Remo, Ogun State</p>
+        <p>Phone: +234 803 456 7890</p>
+        <p>Email: hello@savoryhaven.ng</p>
+        <p>Opening Hours: Monday - Saturday (8:30 AM - 9:30 PM), Sunday (12:00 PM - 8:30 PM)</p>
+
+    </section>
+
+    <hr>
+ <section id="reservations">
+        <h2>Reservations</h2>
+        <p>
+            We invite you to join us for an unforgettable evening. Reservations
+            are recommended, especially for weekends and private events.
+        </p>
+
+        <img src="images/reservations.svg" alt="Reserve your table at Elite Cuisines" width="400">
+
+        <!-- Form attributes demonstrated: autocomplete, required, autocapitalize,
+             plus placeholder, name, type, value, rows, spellcheck and form controls. -->
+        <h3>Make a Reservation</h3>
+        <form action="#" method="get" autocomplete="on" title="Reservation request form">
+            <fieldset>
+                <legend>Guest and booking details</legend>
+
+                <p>
+                    <label for="guest-name">Full Name:</label>
+                    <input type="text" id="guest-name" name="guest_name"
+                           placeholder="Enter your full name" autocomplete="name"
+                           autocapitalize="words" required>
+                </p>
+
+                <p>
+                    <label for="guest-email">Email Address:</label>
+                    <input type="email" id="guest-email" name="email"
+                           placeholder="name@example.com" autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="guest-phone">Telephone:</label>
+                    <input type="tel" id="guest-phone" name="telephone"
+                           placeholder="+234..." autocomplete="tel" required>
+                </p>
+
+                <p>
+                    <label for="reservation-date">Reservation Date:</label>
+                    <input type="date" id="reservation-date" name="reservation_date" required>
+                </p>
+
+                <p>
+                    <label for="reservation-time">Preferred Time:</label>
+                    <select id="reservation-time" name="reservation_time" required>
+                        <option value="">-- Select a time --</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="16:00">4:00 PM</option>
+                        <option value="18:00">6:00 PM</option>
+                        <option value="20:00">8:00 PM</option>
+                        <option value="21:00">9:00 PM</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="guest-count">Number of Guests:</label>
+                    <select id="guest-count" name="guest_count" required>
+                        <option value="">-- Select guests --</option>
+                        <option value="1">1 guest</option>
+                        <option value="2">2 guests</option>
+                        <option value="3">3 guests</option>
+                        <option value="4">4 guests</option>
+                        <option value="5">5 guests</option>
+                        <option value="6">6 or more guests</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="special-request">Special Requests:</label>
+                    <textarea id="special-request" name="special_request" rows="4"
+                              placeholder="Tell us about any special requests"
+                              autocapitalize="sentences" spellcheck="true"></textarea>
+                </p>
+
+                <p>
+                    <label>
+     <label>
+                        <input type="checkbox" name="updates" value="yes">
+                        I would like to receive restaurant updates.
+                    </label>
+                </p>
+
+                <button type="submit">Submit Reservation Request</button>
+                <button type="reset">Clear Form</button>
+            </fieldset>
+        </form>
+        <section>
+        <table border="1" cellpadding="6">
+            <caption>Members of Group 6</caption>
+            <thead>
+                <tr>
+                    <th scope="col">S/N</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Deparment</th>
+                    <th scope="col">Matric</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Nnodim Somtochuwku Victor</td><td>Software Engineering</td><td>$18</td></tr>
+                <tr><td>2</td><td>Nsek Ndiana-Abasi</td><td>Software Engineering</td><td>$68</td></tr>
+                <tr><td>3</td><td>Ntada Joel Ehikwe</td><td>Software Engineering</td><td>$14</td></tr>
+                <tr><td>4</td><td>Nuel-Ogunleye Daniel</td><td>Software Engineering</td><td>$14</td></tr>
+                <tr><td>5</td><td>Nwadire Prosper Chukwuka</td><td>Software Engineering</td><td>$14</td></tr>
+                <tr><td>6</td><td>Nwakanma Jedidah Chidubem</td><td>Software Engineering</td><td>$14</td></tr>
+                <tr><td>7</td><td>Nwankwo Chikamso Faith</td><td>Software Engineering</td><td>$14</td></tr>
+                 <tr><td>8</td><td>Nwodo David Chibueze</td><td>Software Engineering</td><td>$14</td></tr>
+                 <tr><td>9</td><td>Nwokike Chinemerem Nicole</td><td>Software Engineering</td><td>$14</td></tr>
+                  <tr><td>10</td><td>Nwokocha Chimsom Daniel</td><td>Software Engineering</td><td>$14</td></tr>
+                  <tr><td>11</td><td>Nwosu Dadochukwuk Michelle</td><td>Software Engineering</td><td>$14</td></tr>
+            </tbody>
+          
+        </table>
+    </section>
+    <footer>
+        <p>&copy; 2026 Savory Haven Restaurant. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
